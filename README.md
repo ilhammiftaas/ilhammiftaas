@@ -34,7 +34,7 @@
 ### 🪪 Character Profile
 | Attribute | Value |
 | :--- | :--- |
-| **Player** | `ilhammiftaas` |
+| **Player** | `Ilham Miftahul Arifin Sugianto` |
 | **Class** | Information Systems Builder |
 | **Base** | Surabaya, Indonesia |
 | **Main Focus** | Desktop Apps, Web Dev & Relational DB |
