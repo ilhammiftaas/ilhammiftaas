@@ -1,6 +1,6 @@
-<!-- Retro Pixel-Art Hero Banner (UPN "Veteran" Jawa Timur + GDG Palette) -->
+<!-- Original 16-bit Pixel-Art Developer Room Hero Banner (UPN "Veteran" Jawa Timur Game on Laptop) -->
 <div align="center">
-  <img src="assets/hero-upnvjt-pixel.png" width="100%" alt="Ilham Miftahul Arifin Sugianto — Retro Pixel-Art Banner (Gerbang Masuk & Twin Tower UPN Veteran Jawa Timur)" />
+  <img src="assets/hero-upnvjt-pixel.png" width="100%" alt="Ilham Miftahul Arifin Sugianto — Pixel-Art Developer Room Playing UPN Veteran Jawa Timur Retro Game" />
 </div>
 
 <!-- Animated Retro Typing HUD -->
@@ -76,7 +76,7 @@
 ## 🎒 Equipment & Power-Ups (Tech Stack)
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,dotnet,mysql,html,css,tailwind,git,github,vs,vscode,figma,linux&theme=dark&perline=7" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=java,py,dotnet,mysql,html,css,tailwind,git,github,visualstudio,vscode,figma,linux&theme=dark&perline=7" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -156,12 +156,12 @@
     <img src="https://img.shields.io/badge/DOWNLOAD%20V1.0.0-FBBC05?style=for-the-badge&logo=rocket&logoColor=0f172a&labelColor=0f172a" alt="Download v1.0.0" />
   </a>
   <a href="https://github.com/ilhammiftaas">
-    <img src="https://img.shields.io/badge/FOLLOW%20PLAYER%201-34A853?style=for-the-badge&logo=google&logoColor=white&labelColor=0f172a" alt="Follow Player 1" />
+    <img src="https://img.shields.io/badge/FOLLOW%20PLAYER%201-34A853?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=0f172a" alt="Follow Player 1" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/footer-arcade.png" width="100%" alt="Press Start — Let's Build Together! (UPN Veteran Jawa Timur Pixel Art Footer)" />
+  <img src="assets/footer-arcade.png" width="100%" alt="Ready to Collaborate? — Let's Build Together! (Original Retro Platformer Footer)" />
 </div>
