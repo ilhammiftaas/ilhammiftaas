@@ -139,7 +139,7 @@
 | :--- | :--- | :--- | :--- |
 | **[🌾 AgriMart v2](https://github.com/ilhammiftaas/AgriMartv2)** | `VB.NET` · `MySQL` · `Crystal Reports` | Sistem manajemen toko pertanian multi-role (**Admin, Kasir, Owner**) dengan least-privilege SQL `GRANT`, laporan PDF/cetak, & SHA-256 verified release. | [📦 Release v1.0.0](https://github.com/ilhammiftaas/AgriMartv2/releases/tag/v1.0.0) |
 | **[🧾 Program Kasir Advance](https://github.com/ilhammiftaas/semester-1)** | `Java` | Aplikasi kasir berbasis Java dengan pemisahan peran kasir, admin, dan owner. | [🔗 Repository](https://github.com/ilhammiftaas/semester-1) |
-| **[🐦 Kicaw Mania](https://github.com/ilhammiftaas/kicaw-mania)** | `Python` | Eksplorasi proyek perangkat lunak berbasis Python. | [🔗 Repository](https://github.com/ilhammiftaas/kicaw-mania) |
+| **[🐦 Kicaw Mania](https://github.com/ilhammiftaas/kicaw-mania)** | `Python` · `OpenCV` · `MediaPipe` | Aplikasi Computer Vision real-time untuk deteksi pose wajah–tangan (*video trigger*) & gestur 5 jari ke suara (`gTTS` + `Pygame`). | [🔗 Repository](https://github.com/ilhammiftaas/kicaw-mania) |
 
 ---
 
